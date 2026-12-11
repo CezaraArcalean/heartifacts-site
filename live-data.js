@@ -17,6 +17,12 @@ window.HeartifactsConcerts = [
         youtubeId: 'VW5N0L9QeHU',
         publishedAt: '2026-11-13T19:00:30Z',
         poster: 'all-the-things-she-said-video.webp'
+      },
+      {
+        title: 'Over/Thinking',
+        youtubeId: 'EDXEV_KA4HU',
+        publishedAt: '2026-12-11T18:39:01Z',
+        poster: 'over-thinking-video.webp'
       }
     ],
     photos: [
