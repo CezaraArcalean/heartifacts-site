@@ -22,7 +22,7 @@ window.HeartifactsConcerts = [
         title: 'Over/Thinking',
         youtubeId: 'EDXEV_KA4HU',
         publishedAt: '2026-12-11T18:39:01Z',
-        poster: 'over-thinking-video.webp'
+        poster: 'over-thinking-video-d032713b.webp'
       }
     ],
     photos: [
